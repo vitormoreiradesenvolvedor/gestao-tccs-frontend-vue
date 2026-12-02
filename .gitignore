@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.vite/
+
+# Saidas do Playwright
+test-results/
+playwright-report/
+blob-report/
+.playwright/
+
+# Sistema e editor
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Variaveis locais
+.env
+.env.local

@@ -1,0 +1,24 @@
+{
+  "name": "gestao-tccs-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Front-end Vue.js para a API de Gestao de TCCs (GAC116 - Programacao Web)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui"
+  },
+  "dependencies": {
+    "chart.js": "4.4.7",
+    "vue": "3.5.13",
+    "vue-router": "4.5.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.49.1",
+    "@vitejs/plugin-vue": "5.2.1",
+    "vite": "6.0.7"
+  }
+}
