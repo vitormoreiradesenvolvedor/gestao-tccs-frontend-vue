@@ -19,7 +19,23 @@ Tecnologia escolhida: **Vue.js 3** com Vite, Vue Router e Chart.js.
 
 Extras: edição e exclusão de TCC, filtros por status e tipo, validação de PDF no navegador e suíte de testes E2E com Playwright.
 
-## Como rodar
+## Como rodar com um comando
+
+```bash
+./run.sh
+```
+
+O script cuida de tudo: baixa o backend do professor, cria o ambiente virtual do Python, instala as dependências, popula o banco, sobe o Django e o Vite, e imprime no terminal um painel com os endereços, as credenciais do admin e como validar cada critério da nota. Um `Ctrl+C` derruba os dois serviços juntos.
+
+```bash
+./run.sh --reset    # apaga o banco e popula de novo antes de subir
+./run.sh --e2e      # sobe tudo, roda os 15 testes E2E e encerra
+./run.sh --ajuda    # mostra as opções
+```
+
+Detalhes em [docs/08-script-run.md](docs/08-script-run.md).
+
+## Como rodar na mão
 
 ### 1. Backend (precisa estar no ar primeiro)
 
@@ -63,3 +79,4 @@ A pasta [`docs/`](docs/) explica o projeto passo a passo:
 * [Integração com a API](docs/05-integracao-com-a-api.md)
 * [Testes E2E](docs/06-testes-e2e.md)
 * [Como rodar](docs/07-como-rodar.md)
+* [O script run.sh](docs/08-script-run.md)

@@ -14,6 +14,7 @@
 
 ```
 .
+├── run.sh                      Sobe backend e front juntos, Ctrl+C derruba os dois
 ├── index.html                  Página HTML única, carrega o src/main.js
 ├── package.json                Dependências e scripts (dev, build, test:e2e)
 ├── vite.config.js              Porta do servidor e proxy de /api e /media para o Django
@@ -54,9 +55,12 @@
 │   ├── cadastro-upload-status.spec.js  Testa cadastrar, subir PDF, trocar status
 │   └── dashboard.spec.js               Testa indicadores e gráficos
 │
-└── docs/                       ESTA DOCUMENTAÇÃO
-    ├── imagens/                Prints das telas
-    └── *.md
+├── docs/                       ESTA DOCUMENTAÇÃO
+│   ├── imagens/                Prints das telas
+│   └── *.md
+│
+├── backend/                    Backend do professor, baixado pelo run.sh (fora do git)
+└── .run-logs/                  Logs da última execução do run.sh (fora do git)
 ```
 
 ## Como saber onde mexer
@@ -71,3 +75,4 @@
 | O formato da tabela das telas simples | `src/components/ListaEntidade.vue` |
 | Um gráfico novo no dashboard | `src/views/DashboardView.vue` |
 | O endereço do backend | `vite.config.js`, na parte do `proxy` |
+| O jeito de subir o projeto | `run.sh` |

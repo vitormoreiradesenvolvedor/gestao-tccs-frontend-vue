@@ -1,5 +1,9 @@
 # 7. Como rodar do zero
 
+> Atalho: `./run.sh` faz tudo o que esta pagina descreve, de uma vez so.
+> Veja [O script run.sh](08-script-run.md). O passo a passo abaixo fica aqui para
+> quem quiser entender o que o script faz por baixo, ou rodar na mao.
+
 ## O que precisa estar instalado
 
 * Node.js 18 ou mais novo

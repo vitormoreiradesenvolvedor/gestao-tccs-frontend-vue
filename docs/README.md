@@ -10,5 +10,6 @@ Leia na ordem abaixo se for a primeira vez.
 5. [Integração com a API](05-integracao-com-a-api.md): os endpoints usados e o upload de PDF.
 6. [Testes E2E](06-testes-e2e.md): o que é testado e como rodar.
 7. [Como rodar](07-como-rodar.md): passo a passo do zero.
+8. [O script run.sh](08-script-run.md): subir e descer o projeto inteiro com um comando.
 
 Resumo em uma frase: o Vue mostra as telas, o arquivo `src/api/client.js` conversa com o Django, e tudo o que aparece na tela veio de um endpoint REST.

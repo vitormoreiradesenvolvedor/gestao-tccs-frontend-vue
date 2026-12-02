@@ -2,6 +2,10 @@ node_modules/
 dist/
 .vite/
 
+# Backend clonado pelo run.sh e logs da execucao
+backend/
+.run-logs/
+
 # Saidas do Playwright
 test-results/
 playwright-report/
